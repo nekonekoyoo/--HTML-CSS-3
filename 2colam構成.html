@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>画像と文章の２カラム</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="w-full min-h-screen p-2">
+    <header class="flex">
+        <button class="p-3 text-center text-white bg-gray-600 hover:text-sky-200">Page Content</button>
+        <button class="p-3 text-center text-white bg-gray-600 hover:text-sky-200">EDIT</button>
+        <button class="p-3 text-center text-white bg-gray-600 hover:text-sky-200">SETTINGS</button>
+    </header>
+    <main class="w-hull max-w-[1000px] mx-auto mt-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-8">
+            <img src="image3/rivephote.jpg" alt="森の川" class="w-hull max-w-[480px] mx-auto h-auto p-2">
+
+            <div class="flex flex-col gap-4">
+                <h1 class="text-lg font-bold">ABOUT</h1>
+
+                <p class="text-base/1.8 mt-5">
+                    木漏れ日が優しく差し込む深い森の奥で、清らかな小川が静かに流れている。苔むした岩の間をすり抜ける水音は、まるで自然が奏でる穏やかな旋律のようだ。湿り気を帯びた土の香りと澄んだ空気が、訪れる人の心をゆっくりと解きほぐしていく。
+                </p>
+                <p class="text-base/1.8">
+                    季節ごとに表情を変える木々の葉が水面に映り込み、光の粒となって揺らめく。時間を忘れてただ自然の息吹に耳を澄ませるひとときは、日常の喧騒から離れた特別な安らぎを与えてくれる。
+                </p>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
